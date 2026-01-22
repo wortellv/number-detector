@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Detect KG mobile operator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    <h3>Detect KG mobile operator</h3>
+
+    <div class="input-group">
+      <input 
+        type="text" 
+        id="phoneInput" 
+        placeholder="+996XXXXXXXXX"
+      >
+      <button id="detectBtn" hidden>Detect</button>
+    </div>
+
+    <div class="operator" id="operator"></div>
+  </div>
+
+  <div class="hint">
+    💡 Enter number in following formats: 0500887799 (local) or +996500887799 (international)
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
